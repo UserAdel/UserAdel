@@ -4,7 +4,7 @@
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/201119915593)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/adel-hany)
-![EduLens](https://img.shields.io/badge/Lead%20Full--Stack%20Engineer-EduLens-38bdf8?style=flat-square)
+![EduLens](https://img.shields.io/badge/Full--Stack%20Engineer-EduLens-38bdf8?style=flat-square)
 
 </p>
 
@@ -12,10 +12,10 @@
 
 ```yaml
 name: Adel Hany
-role: Lead Full-Stack Engineer @ EduLens (Dec 2025 - present)
+role: Full-Stack Engineer @ EduLens (Dec 2025 - present)
 also: Freelance developer for clients in Saudi Arabia and Egypt
 location: Cairo, Egypt
-education: B.Sc. Computer & Systems Engineering, Zagazig University
+education: B.Sc. Computer & Systems Engineering
 languages: [Arabic (native), English (B2)]
 ```
 
@@ -23,30 +23,61 @@ languages: [Arabic (native), English (B2)]
 
 ## What I've built
 
-<sub>Click a card to open the product.</sub>
-
 ### 🏢 At EduLens
 
-<p align="center">
-<a href="https://edu-lens.com/"><img src="assets/cards/edulens.svg" width="400" alt="EduLens: Marketplace where teachers and academies sell courses, exams and books"></a>
-<a href="https://play.google.com/store/apps/details?id=com.edulens.carven"><img src="assets/cards/carven.svg" width="400" alt="Carven: Management system for tutoring centres, with a student app"></a>
-<a href="https://play.google.com/store/apps/details?id=com.edulens.golden"><img src="assets/cards/newtech.svg" width="400" alt="NewTech: Multi-teacher EdTech SaaS, for example Golden Academy"></a>
-<a href="https://play.google.com/store/apps/details?id=com.edulens.nasu"><img src="assets/cards/nasu.svg" width="400" alt="NASU: University platform for live classrooms"></a>
-<a href="https://play.google.com/store/apps/details?id=app.qanoniapp.com"><img src="assets/cards/qanoni.svg" width="400" alt="Qanoni: Legal education platform for law students"></a>
-<img src="assets/cards/whatsapp.svg" width="400" alt="WhatsApp Gateway: Self-hosted company messaging service">
-</p>
-
-<p align="center"><sub>Also available on — Carven: <a href="https://apps.apple.com/app/id6822079153">App Store</a> &nbsp;|&nbsp; NewTech: <a href="https://apps.apple.com/app/golden-academy/id6789908891">App Store</a> &nbsp;|&nbsp; NASU: <a href="https://apps.apple.com/app/nasu/id6761329211">App Store</a> &nbsp;|&nbsp; Qanoni: <a href="https://apps.apple.com/app/id6755084229">App Store</a></sub></p>
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<picture><img src="assets/cards/edulens.svg" width="400" alt="EduLens: Marketplace where teachers and academies sell courses, exams and books"></picture><br>
+<a href="https://edu-lens.com/"><img src="https://img.shields.io/badge/Website-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" height="28" alt="Website"></a>
+</td>
+<td width="50%" align="center" valign="top">
+<picture><img src="assets/cards/carven.svg" width="400" alt="Carven: Management system for tutoring centres, with a student app"></picture><br>
+<a href="https://play.google.com/store/apps/details?id=com.edulens.carven"><img src="https://img.shields.io/badge/Google%20Play-34a853?style=for-the-badge&logo=googleplay&logoColor=white" height="28" alt="Google Play"></a> <a href="https://apps.apple.com/app/id6822079153"><img src="https://img.shields.io/badge/App%20Store-0d96f6?style=for-the-badge&logo=appstore&logoColor=white" height="28" alt="App Store"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<picture><img src="assets/cards/newtech.svg" width="400" alt="NewTech: Multi-teacher EdTech SaaS, for example Golden Academy"></picture><br>
+<a href="https://play.google.com/store/apps/details?id=com.edulens.golden"><img src="https://img.shields.io/badge/Google%20Play-34a853?style=for-the-badge&logo=googleplay&logoColor=white" height="28" alt="Google Play"></a> <a href="https://apps.apple.com/app/golden-academy/id6789908891"><img src="https://img.shields.io/badge/App%20Store-0d96f6?style=for-the-badge&logo=appstore&logoColor=white" height="28" alt="App Store"></a>
+</td>
+<td width="50%" align="center" valign="top">
+<picture><img src="assets/cards/nasu.svg" width="400" alt="NASU: University platform for live classrooms"></picture><br>
+<a href="https://play.google.com/store/apps/details?id=com.edulens.nasu"><img src="https://img.shields.io/badge/Google%20Play-34a853?style=for-the-badge&logo=googleplay&logoColor=white" height="28" alt="Google Play"></a> <a href="https://apps.apple.com/app/nasu/id6761329211"><img src="https://img.shields.io/badge/App%20Store-0d96f6?style=for-the-badge&logo=appstore&logoColor=white" height="28" alt="App Store"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<picture><img src="assets/cards/qanoni.svg" width="400" alt="Qanoni: Legal education platform for law students"></picture><br>
+<a href="https://play.google.com/store/apps/details?id=app.qanoniapp.com"><img src="https://img.shields.io/badge/Google%20Play-34a853?style=for-the-badge&logo=googleplay&logoColor=white" height="28" alt="Google Play"></a> <a href="https://apps.apple.com/app/id6755084229"><img src="https://img.shields.io/badge/App%20Store-0d96f6?style=for-the-badge&logo=appstore&logoColor=white" height="28" alt="App Store"></a>
+</td>
+<td width="50%" align="center" valign="top">
+<picture><img src="assets/cards/whatsapp.svg" width="400" alt="WhatsApp Gateway: Self-hosted company messaging service"></picture><br>
+<sub>🔒 Internal company service</sub>
+</td>
+</tr>
+</table>
 
 ### 🧑‍💻 Freelance
 
-<p align="center">
-<a href="https://sirajed.com/"><img src="assets/cards/siraj.svg" width="400" alt="Siraj: Saudi platform for 1-to-1 online lessons"></a>
-<a href="https://apps.apple.com/app/aya-womens-health/id6763802502"><img src="assets/cards/aya.svg" width="400" alt="AYA: Women's health app in Arabic, English and French"></a>
-<a href="https://hurghadafrench-guide.com/"><img src="assets/cards/hurghada.svg" width="400" alt="Hurghada French Guide: French and English tour-booking website"></a>
-</p>
-
-<p align="center"><sub>Also available on — Siraj: <a href="https://play.google.com/store/apps/details?id=com.siraj.mobile">Google Play</a></sub></p>
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<picture><img src="assets/cards/siraj.svg" width="400" alt="Siraj: Saudi platform for 1-to-1 online lessons"></picture><br>
+<a href="https://sirajed.com/"><img src="https://img.shields.io/badge/Website-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" height="28" alt="Website"></a> <a href="https://play.google.com/store/apps/details?id=com.siraj.mobile"><img src="https://img.shields.io/badge/Google%20Play-34a853?style=for-the-badge&logo=googleplay&logoColor=white" height="28" alt="Google Play"></a>
+</td>
+<td width="50%" align="center" valign="top">
+<picture><img src="assets/cards/aya.svg" width="400" alt="AYA: Women's health app in Arabic, English and French"></picture><br>
+<a href="https://apps.apple.com/app/aya-womens-health/id6763802502"><img src="https://img.shields.io/badge/App%20Store-0d96f6?style=for-the-badge&logo=appstore&logoColor=white" height="28" alt="App Store"></a>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<picture><img src="assets/cards/hurghada.svg" width="400" alt="Hurghada French Guide: French and English tour-booking website"></picture><br>
+<a href="https://hurghadafrench-guide.com/"><img src="https://img.shields.io/badge/Website-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" height="28" alt="Website"></a>
+</td>
+</tr>
+</table>
 
 ## What I'm good at
 
