@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Adel Hany, Full-Stack Engineer">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e3a5f"/></linearGradient></defs>
+<style>
+text{font-family:Segoe UI,Ubuntu,Arial,sans-serif}
+.h{font-size:58px;font-weight:700;fill:#f8fafc}
+.r{font-size:30px;fill:#38bdf8;opacity:0;animation:f 9s infinite}
+.s{font-size:18px;fill:#94a3b8}
+.n{font-size:14px;font-weight:700;fill:#e2e8f0;text-anchor:middle}
+.l{stroke:#38bdf8;stroke-width:2;stroke-dasharray:8 8;animation:d 1.2s linear infinite}
+@keyframes f{0%{opacity:0}5%,28%{opacity:1}33%,100%{opacity:0}}
+@keyframes d{to{stroke-dashoffset:-16}}
+</style>
+<rect width="1200" height="260" rx="18" fill="url(#g)"/>
+<text class="h" x="60" y="108">Adel Hany</text>
+<text class="r" style="animation-delay:-1s" x="60" y="172">Full-Stack Engineer</text><text class="r" style="animation-delay:-7s" x="60" y="172">Node.js · NestJS · Laravel</text><text class="r" style="animation-delay:-4s" x="60" y="172">React · React Native · Expo</text>
+<text class="s" x="60" y="214">Cairo, Egypt · Web, mobile and back end, from database to deployment</text>
+<line class="l" x1="850" y1="60" x2="1010" y2="120"/><line class="l" x1="1010" y1="120" x2="880" y2="205"/><line class="l" x1="880" y1="205" x2="850" y2="60"/><line class="l" x1="1010" y1="120" x2="1100" y2="50"/><circle cx="850" cy="60" r="30" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/><text class="n" x="850" y="65">API</text><circle cx="1010" cy="120" r="30" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/><text class="n" x="1010" y="125">DB</text><circle cx="880" cy="205" r="30" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/><text class="n" x="880" y="210">WEB</text><circle cx="1100" cy="50" r="30" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/><text class="n" x="1100" y="55">APP</text>
+</svg>
