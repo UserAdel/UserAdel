@@ -21,6 +21,24 @@ languages: [Arabic (native), English (B2)]
 
 > 🔒 Most of my work is private code, so it doesn't show up in my public repositories. The products below are live.
 
+## Experience
+
+### 🏢 Full-Stack Engineer · EduLens
+<sub>Dec 2025 - Present · Cairo, Egypt · EdTech company serving 100,000+ students</sub>
+
+- Build and maintain six company products (EduLens, Carven, NewTech, NASU, Qanoni and a WhatsApp gateway) with a small team, review code and support junior developers
+- Built Kashier payments across three products, with signed checkout and retry-safe callbacks
+- Built how the company bills and pays teachers: monthly settlement invoices, scheduled invoice jobs and overdue account freezing
+- Built React 19 + TypeScript admin, teacher and student apps
+
+### 🧑‍💻 Freelance Full-Stack Engineer · Self-employed
+<sub>Dec 2025 - Present · Remote · Clients in Saudi Arabia and Egypt</sub>
+
+- Built almost all of Siraj, a Saudi online tutoring platform: API, web app, admin dashboard, mobile app and landing site
+- Main app developer of AYA, a women's health app, and built its whole doctors' web portal
+- Built Hurghada French Guide, a French/English tour-booking site with automated WhatsApp reminders
+- Own delivery from requirements to deployment (Docker, Nginx, PM2, GitHub Actions)
+
 ## What I've built
 
 ### 🏢 At EduLens
