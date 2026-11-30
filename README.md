@@ -21,6 +21,10 @@ I build web apps, mobile apps and the back ends behind them.
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://edu-lens.com/"><img src="assets/cards/edulens.svg" width="100%" align="top" alt="EduLens: Marketplace where teachers and academies sell courses, exams and books"></a><br><img src="assets/footer/left-160.svg" width="33.33%" align="top" alt=""><a href="https://edu-lens.com/"><img src="assets/footer/web.svg" width="33.33%" align="top" alt="Website"></a><img src="assets/footer/right-160.svg" width="33.33%" align="top" alt=""></td>
+<td width="50%" valign="top"><a href="https://sirajed.com/"><img src="assets/cards/siraj.svg" width="100%" align="top" alt="Siraj Website: web app and landing site for 1-to-1 online lessons"></a><br><img src="assets/footer/left-160.svg" width="33.33%" align="top" alt=""><a href="https://sirajed.com/"><img src="assets/footer/web.svg" width="33.33%" align="top" alt="Website"></a><img src="assets/footer/right-160.svg" width="33.33%" align="top" alt=""></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://hurghadafrench-guide.com/"><img src="assets/cards/hurghada.svg" width="100%" align="top" alt="Hurghada French Guide: French and English tour-booking website"></a><br><img src="assets/footer/left-160.svg" width="33.33%" align="top" alt=""><a href="https://hurghadafrench-guide.com/"><img src="assets/footer/web.svg" width="33.33%" align="top" alt="Website"></a><img src="assets/footer/right-160.svg" width="33.33%" align="top" alt=""></td>
 <td width="50%" valign="top"><a href="https://apps.apple.com/app/aya-womens-health/id6763802502"><img src="assets/cards/aya.svg" width="100%" align="top" alt="AYA: Women's health app in Arabic, English and French"></a><br><img src="assets/footer/left-160.svg" width="33.33%" align="top" alt=""><a href="https://apps.apple.com/app/aya-womens-health/id6763802502"><img src="assets/footer/ios.svg" width="33.33%" align="top" alt="App Store"></a><img src="assets/footer/right-160.svg" width="33.33%" align="top" alt=""></td>
 </tr>
 <tr>
@@ -32,12 +36,8 @@ I build web apps, mobile apps and the back ends behind them.
 <td width="50%" valign="top"><a href="https://play.google.com/store/apps/details?id=app.qanoniapp.com"><img src="assets/cards/qanoni.svg" width="100%" align="top" alt="Qanoni: Legal education platform for law students"></a><br><img src="assets/footer/left-80.svg" width="16.66%" align="top" alt=""><a href="https://play.google.com/store/apps/details?id=app.qanoniapp.com"><img src="assets/footer/play.svg" width="33.33%" align="top" alt="Google Play"></a><a href="https://apps.apple.com/app/id6755084229"><img src="assets/footer/ios.svg" width="33.33%" align="top" alt="App Store"></a><img src="assets/footer/right-80.svg" width="16.66%" align="top" alt=""></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.siraj.mobile"><img src="assets/cards/siraj-app.svg" width="100%" align="top" alt="Siraj App: mobile app for 1-to-1 online lessons"></a><br><img src="assets/footer/left-80.svg" width="16.66%" align="top" alt=""><a href="https://play.google.com/store/apps/details?id=com.siraj.mobile"><img src="assets/footer/play.svg" width="33.33%" align="top" alt="Google Play"></a><a href="https://apps.apple.com/app/id6808977209"><img src="assets/footer/ios.svg" width="33.33%" align="top" alt="App Store"></a><img src="assets/footer/right-80.svg" width="16.66%" align="top" alt=""></td>
 <td width="50%" valign="top"><img src="assets/cards/whatsapp.svg" width="100%" align="top" alt="WhatsApp Gateway: Self-hosted company messaging service"><br><img src="assets/footer/internal.svg" width="100%" align="top" alt="Internal company service"></td>
-<td width="50%" valign="top"><a href="https://sirajed.com/"><img src="assets/cards/siraj.svg" width="100%" align="top" alt="Siraj: Saudi platform for 1-to-1 online lessons"></a><br><a href="https://sirajed.com/"><img src="assets/footer/web-left.svg" width="33.33%" align="top" alt="Website"></a><a href="https://play.google.com/store/apps/details?id=com.siraj.mobile"><img src="assets/footer/play.svg" width="33.33%" align="top" alt="Google Play"></a><a href="https://apps.apple.com/app/id6808977209"><img src="assets/footer/ios-right.svg" width="33.33%" align="top" alt="App Store"></a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://hurghadafrench-guide.com/"><img src="assets/cards/hurghada.svg" width="100%" align="top" alt="Hurghada French Guide: French and English tour-booking website"></a><br><img src="assets/footer/left-160.svg" width="33.33%" align="top" alt=""><a href="https://hurghadafrench-guide.com/"><img src="assets/footer/web.svg" width="33.33%" align="top" alt="Website"></a><img src="assets/footer/right-160.svg" width="33.33%" align="top" alt=""></td>
-<td width="50%"></td>
 </tr>
 </table>
 
