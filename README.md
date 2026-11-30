@@ -82,12 +82,6 @@ I build web apps, mobile apps and the back ends behind them.
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
-<h2 align="center">⭐ What I'm good at</h2>
-
-<p align="center"><img src="assets/strengths.svg" width="100%" alt="Payments and billing, live and protected video, real-time and background work, multilingual interfaces"></p>
-
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
-
 <h2 align="center">🛠️ Tech stack</h2>
 
 <p align="center"><b>Languages and back end</b><br><br>
