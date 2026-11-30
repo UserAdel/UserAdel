@@ -78,7 +78,7 @@ I build web apps, mobile apps and the back ends behind them.
 
 <h2 align="center">💼 Experience</h2>
 
-<p align="center"><img src="assets/experience.svg" width="100%" alt="Experience: Full-Stack Engineer · EduLens, Dec 2025 - Present; Freelance Full-Stack Engineer · Self-employed, Dec 2025 - Present; B.Sc. Computer &amp; Systems Engineering · Zagazig University, 2018 - 2023"></p>
+<p align="center"><img src="assets/experience.svg" width="100%" alt="Experience: Lead Full-Stack Engineer · EduLens, Dec 2025 - Present; Freelance Full-Stack Engineer · Self-employed, Dec 2025 - Present; B.Sc. Computer &amp; Systems Engineering · Zagazig University, 2018 - 2023; Military Service (completed) · Egyptian Armed Forces, Jun 2023 - Mar 2025"></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
