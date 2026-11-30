@@ -51,11 +51,6 @@ I build web apps, mobile apps and the back ends behind them.
 
 <h2 align="center">🛠️ Tech stack</h2>
 
-<p align="center"><b>Languages and back end</b><br><br>
-<img src="https://skillicons.dev/icons?i=ts,js,php,py,nodejs,nestjs,express,laravel,flask" alt="TypeScript, JavaScript, PHP, Python, Node.js, NestJS, Express, Laravel, Flask"></p>
+<p align="center"><img src="assets/stack.svg" width="100%" alt="TypeScript, JavaScript, PHP, Python, Node.js, NestJS, Express, Laravel, Flask, React, React Router, Vite, Redux, Tailwind CSS, Expo, TanStack Query, MySQL, PostgreSQL, MongoDB, Redis, Prisma, Docker, Nginx, GitHub Actions, Linux, Cloudflare, Firebase"></p>
 
-<p align="center"><b>Front end and mobile</b><br><br>
-<img src="https://skillicons.dev/icons?i=react,vite,redux,tailwind" alt="React, Vite, Redux, Tailwind CSS"></p>
-
-<p align="center"><b>Databases and DevOps</b><br><br>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,prisma,docker,nginx,githubactions,linux,cloudflare,firebase" alt="MySQL, PostgreSQL, MongoDB, Redis, Prisma, Docker, Nginx, GitHub Actions, Linux, Cloudflare, Firebase"></p>
+<p align="center"><img src="assets/footer-wave.svg" width="100%" alt=""></p>
