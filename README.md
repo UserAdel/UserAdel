@@ -12,8 +12,6 @@ I'm a full-stack engineer at <b>EduLens</b> and a freelance developer for client
 I build web apps, mobile apps and the back ends behind them.
 </p>
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="100,000+ students served by EduLens, 6 company products, 3 payment gateways, interfaces in Arabic, English and French"></p>
-
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <h2 align="center">🚀 What I've built</h2>
@@ -80,52 +78,13 @@ I build web apps, mobile apps and the back ends behind them.
 
 <h2 align="center">💼 Experience</h2>
 
-<details open>
-<summary><b>🏢 Full-Stack Engineer · EduLens</b> &nbsp;<sub>Dec 2025 - Present · Cairo, Egypt</sub></summary>
-<br>
-
-- Build and maintain six company products (EduLens, Carven, NewTech, NASU, Qanoni and a WhatsApp gateway) with a small team, review code and support junior developers
-- Built Kashier payments across three products, with signed checkout and retry-safe callbacks
-- Built how the company bills and pays teachers: monthly settlement invoices, scheduled invoice jobs and overdue account freezing
-- Built React 19 + TypeScript admin, teacher and student apps
-
-</details>
-
-<details>
-<summary><b>🧑‍💻 Freelance Full-Stack Engineer · Self-employed</b> &nbsp;<sub>Dec 2025 - Present · Remote</sub></summary>
-<br>
-
-- Built almost all of Siraj, a Saudi online tutoring platform: API, web app, admin dashboard, mobile app and landing site
-- Main app developer of AYA, a women's health app, and built its whole doctors' web portal
-- Built Hurghada French Guide, a French/English tour-booking site with automated WhatsApp reminders
-- Own delivery from requirements to deployment (Docker, Nginx, PM2, GitHub Actions)
-
-</details>
-
-<details>
-<summary><b>🎓 B.Sc. Computer &amp; Systems Engineering · Zagazig University</b></summary>
-<br>
-
-- Faculty of Engineering, 2018 - 2023
-- Graduation project: Professor Assistant web app, graded Excellent (ranked 1st in department)
-- Languages: Arabic (native), English (B2)
-
-</details>
+<p align="center"><img src="assets/experience.svg" width="100%" alt="Experience: Full-Stack Engineer · EduLens, Dec 2025 - Present; Freelance Full-Stack Engineer · Self-employed, Dec 2025 - Present; B.Sc. Computer &amp; Systems Engineering · Zagazig University, 2018 - 2023"></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <h2 align="center">⭐ What I'm good at</h2>
 
-<table>
-<tr>
-<td width="50%" valign="top"><h4>💳 Payments and billing</h4>Kashier, MyFatoorah and Telr, with retry-safe callbacks</td>
-<td width="50%" valign="top"><h4>🎥 Live and protected video</h4>LiveKit (WebRTC), Cloudflare R2, BunnyNet</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><h4>💬 Real-time and background work</h4>Socket.IO, BullMQ, scheduled jobs</td>
-<td width="50%" valign="top"><h4>🌍 Multilingual interfaces</h4>Arabic, English and French</td>
-</tr>
-</table>
+<p align="center"><img src="assets/strengths.svg" width="100%" alt="Payments and billing, live and protected video, real-time and background work, multilingual interfaces"></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
@@ -139,16 +98,3 @@ I build web apps, mobile apps and the back ends behind them.
 
 <p align="center"><b>Databases and DevOps</b><br><br>
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,prisma,docker,nginx,githubactions,linux,cloudflare,firebase" alt="MySQL, PostgreSQL, MongoDB, Redis, Prisma, Docker, Nginx, GitHub Actions, Linux, Cloudflare, Firebase"></p>
-
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
-
-<h2 align="center">🤝 Let's connect</h2>
-
-<p align="center">Open to conversations about full-stack engineering and EdTech.</p>
-
-<p align="center">
-<a href="https://useradel.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-5c33cc?style=for-the-badge&logo=googlechrome&logoColor=white" height="32" alt="Portfolio"></a>
-<a href="https://useradel.github.io/Portfolio/Adel_Hany_Full_Stack_Engineer_CV.pdf"><img src="https://img.shields.io/badge/Download%20CV-0f766e?style=for-the-badge&logo=readdotcv&logoColor=white" height="32" alt="Download CV"></a>
-<a href="https://linkedin.com/in/adel-hany"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" height="32" alt="LinkedIn"></a>
-<a href="https://wa.me/201119915593"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="32" alt="WhatsApp"></a>
-</p>
